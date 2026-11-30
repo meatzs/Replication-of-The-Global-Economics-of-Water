@@ -1,6 +1,6 @@
 # Water availability and comparative advantage
 
-Replication and robustness extension of Debaere (2014), Empirical Methods, University of Zurich, HS 2026, Problem Set 3. This repository accompanies the revised V5 report.
+Replication and robustness extension of Debaere (2014), Empirical Methods, University of Zurich, HS 2026, Problem Set 3.
 
 ## Original data and replication materials
 
@@ -61,7 +61,7 @@ All files below are generated in `results/` by `python main.py`.
 | Country-level scarcity discussion | `scarcity_sensitivity.csv`, `scarcity_group_summary.csv` |
 | Replication verification and discrepancies | `published_comparison.csv`, `audit.json` |
 
-The `.tex` outputs are complete `tabular` environments (requiring LaTeX's `booktabs` package), which can replace the corresponding `tabular` blocks in the report. The V5 report uses embedded table bodies and a figure at `results_V1/figure1_V1.png`; to update it, copy the generated figure to that location or change its `\includegraphics` path. This repository reproduces the empirical exhibits, not the full manuscript PDF (submitted separately through OLAT).
+The `.tex` outputs are complete `tabular` environments (requiring LaTeX's `booktabs` package), which can replace the corresponding `tabular` blocks in the report. The report uses embedded table bodies and a figure at `results_V1/figure1_V1.png`; to update it, copy the generated figure to that location or change its `\includegraphics` path. This repository reproduces the empirical exhibits, not the full manuscript PDF (submitted separately through OLAT).
 
 ## Verification and interpretation
 
